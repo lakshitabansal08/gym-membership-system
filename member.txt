@@ -1,4 +1,4 @@
 Gym Membership System
-Member Name: Not Assigned
-Membership Status: Pending
+Member Name: lakshita
+Membership Status: active
 Trainer: Not Assigned
