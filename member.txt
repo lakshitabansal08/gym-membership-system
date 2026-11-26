@@ -1,4 +1,0 @@
-Gym Membership System
-Member Name: Not Assigned
-Membership Status: Pending
-Trainer: Not Assigned
