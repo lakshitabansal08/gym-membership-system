@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 Gym Membership System
 Member Name: lakshita
 Membership Status: active
 Trainer: Not Assigned
+=======
+>>>>>>> feature/trainer-assignment
